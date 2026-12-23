@@ -1,0 +1,30 @@
+{
+  "title": "From an idea to an editable figure",
+  "layout": {
+    "kind": "horizontal"
+  },
+  "nodes": [
+    {
+      "id": "plan",
+      "label": "Plan the diagram"
+    },
+    {
+      "id": "draw",
+      "label": "Build vector objects"
+    },
+    {
+      "id": "review",
+      "label": "Check the result"
+    }
+  ],
+  "edges": [
+    {
+      "source": "plan",
+      "target": "draw"
+    },
+    {
+      "source": "draw",
+      "target": "review"
+    }
+  ]
+}
